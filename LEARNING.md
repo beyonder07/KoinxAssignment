@@ -99,3 +99,7 @@
 ### 11/28/2026 - Optimizing Dockerfiles for Multi-Stage Builds
 - Completed learning segment on: *Updated package files and verified dependency version parity.*
 - Sandbox action completed: `Refined README stats layout with progress bars.`
+
+### 12/12/2026 - Git Workflows & Automated Pipelines
+- Completed learning segment on: *Updated package files and verified dependency version parity.*
+- Sandbox action completed: `Updated logger service to support file stream rotations.`
